@@ -1,0 +1,43 @@
+# Souveniria
+
+> Souveniria est un journal familial imprimé, adapté aux seniors. Chaque mois, la famille ajoute ses photos et ses messages depuis son téléphone ; Souveniria met tout en page, imprime en Suisse un journal de 12 pages en grands caractères et l'envoie par La Poste à la personne âgée, à domicile ou en EMS.
+
+Souveniria a été créé à Montreux (Vaud, Suisse) par Katherine Restrepo. Le journal est livré partout en Suisse. Les photos et les données des familles sont hébergées en Suisse.
+
+## Pour qui
+
+- Les familles qui veulent partager leurs photos avec des grands-parents qui n'utilisent pas de smartphone ou de tablette.
+- Les personnes âgées à domicile ou en EMS (établissement médico-social).
+- Les EMS qui souhaitent un partenariat.
+
+## Ce que contient le journal
+
+- 12 pages en grands caractères, faciles à lire.
+- Les photos et les petits mots de la famille (jusqu'à 40 photos par mois).
+- Des jeux adaptés (sudoku, proverbes à compléter, etc.), un almanach du mois et des nouvelles douces de Suisse et du monde, au choix de la famille.
+
+## Fonctionnement
+
+1. Une personne de la famille crée le journal en ligne et reçoit un code famille.
+2. Toute la famille ajoute ses photos et ses messages jusqu'au 25 du mois.
+3. Le journal est imprimé en Suisse et arrive par La Poste au début du mois suivant.
+
+## Prix (CHF)
+
+- Abonnement : 22 CHF par mois, résiliable à tout moment.
+- Journal à l'unité, sans engagement : 25 CHF.
+- Impression et envoi par La Poste compris.
+
+## Pages principales
+
+- [Accueil](https://souveniria.ch/)
+- [Le journal](https://souveniria.ch/journal.html)
+- [Comment ça marche](https://souveniria.ch/comment-ca-marche.html)
+- [Tarifs](https://souveniria.ch/tarifs.html)
+- [Questions fréquentes](https://souveniria.ch/faq.html)
+- [Notre histoire](https://souveniria.ch/histoire.html)
+- [Protection des données](https://souveniria.ch/protection-des-donnees.html)
+
+## Contact
+
+info@souveniria.ch
